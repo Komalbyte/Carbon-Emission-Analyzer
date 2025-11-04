@@ -1,0 +1,115 @@
+{
+  "regions": {
+    "global": {
+      "electricity_mix": {
+        "coal": 0.38,
+        "natural_gas": 0.23,
+        "nuclear": 0.10,
+        "hydro": 0.16,
+        "renewables": 0.13
+      },
+      "emission_factors": {
+        "coal": 820.0,
+        "natural_gas": 490.0,
+        "nuclear": 12.0,
+        "hydro": 24.0,
+        "renewables": 0.0
+      },
+      "average_emission_factor": 485.0
+    },
+    "us": {
+      "electricity_mix": {
+        "coal": 0.20,
+        "natural_gas": 0.40,
+        "nuclear": 0.19,
+        "hydro": 0.07,
+        "renewables": 0.14
+      },
+      "emission_factors": {
+        "coal": 820.0,
+        "natural_gas": 490.0,
+        "nuclear": 12.0,
+        "hydro": 24.0,
+        "renewables": 0.0
+      },
+      "average_emission_factor": 387.0
+    },
+    "europe": {
+      "electricity_mix": {
+        "coal": 0.15,
+        "natural_gas": 0.20,
+        "nuclear": 0.25,
+        "hydro": 0.15,
+        "renewables": 0.25
+      },
+      "emission_factors": {
+        "coal": 820.0,
+        "natural_gas": 490.0,
+        "nuclear": 12.0,
+        "hydro": 24.0,
+        "renewables": 0.0
+      },
+      "average_emission_factor": 230.0
+    }
+  },
+  "hardware": {
+    "cpu": {
+      "desktop": {
+        "idle_watts": 15.0,
+        "load_watts": 95.0,
+        "efficiency_factor": 0.85
+      },
+      "laptop": {
+        "idle_watts": 8.0,
+        "load_watts": 45.0,
+        "efficiency_factor": 0.80
+      },
+      "server": {
+        "idle_watts": 50.0,
+        "load_watts": 200.0,
+        "efficiency_factor": 0.90
+      }
+    },
+    "memory": {
+      "ddr4": {
+        "watts_per_gb": 0.5,
+        "efficiency_factor": 0.95
+      },
+      "ddr5": {
+        "watts_per_gb": 0.4,
+        "efficiency_factor": 0.97
+      }
+    }
+  },
+  "algorithms": {
+    "complexity_penalties": {
+      "O(1)": 1.0,
+      "O(log n)": 1.2,
+      "O(n)": 1.5,
+      "O(n log n)": 2.0,
+      "O(n²)": 4.0,
+      "O(n³)": 8.0,
+      "O(2ⁿ)": 16.0
+    },
+    "inefficient_patterns": {
+      "bubble_sort": {
+        "complexity": "O(n²)",
+        "penalty": 4.0,
+        "alternative": "merge_sort",
+        "improvement": "O(n log n)"
+      },
+      "nested_loops": {
+        "complexity": "O(n²)",
+        "penalty": 3.0,
+        "alternative": "vectorization",
+        "improvement": "O(n)"
+      },
+      "recursive_fibonacci": {
+        "complexity": "O(2ⁿ)",
+        "penalty": 16.0,
+        "alternative": "iterative_fibonacci",
+        "improvement": "O(n)"
+      }
+    }
+  }
+}
